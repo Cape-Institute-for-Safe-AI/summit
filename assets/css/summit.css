@@ -375,3 +375,81 @@
   height: 100%;
   object-fit: cover;
 }
+
+/* Participants carousel */
+.carousel-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.carousel-controls {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.carousel-btn {
+  width: 48px;
+  height: 48px;
+  border: var(--border);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.carousel-btn + .carousel-btn {
+  border-left: 0;
+}
+
+.carousel-btn:hover:not(:disabled) {
+  background: var(--color-blue);
+  color: #fff;
+}
+
+.carousel-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.carousel {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 1px) / 4);
+  margin-top: 22px;
+  border-top: var(--border);
+  border-left: var(--border);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 4px;
+}
+
+.carousel > .card {
+  scroll-snap-align: start;
+}
+
+@media (max-width: 1100px) {
+  .carousel { grid-auto-columns: calc((100% - 1px) / 3); }
+}
+
+@media (max-width: 800px) {
+  .carousel { grid-auto-columns: calc((100% - 1px) / 2); }
+}
+
+@media (max-width: 520px) {
+  .carousel { grid-auto-columns: 82%; }
+  .carousel-btn { width: 42px; height: 42px; }
+}

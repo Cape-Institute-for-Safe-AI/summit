@@ -179,8 +179,14 @@
   <!-- PARTICIPANTS -->
   <section class="section" id="participants">
     <div class="wrap">
-      <h2 class="section-title">Confirmed participants.</h2>
-      <div class="card-grid card-grid--people">
+      <div class="carousel-head">
+        <h2 class="section-title">Confirmed participants.</h2>
+        <div class="carousel-controls">
+          <button class="carousel-btn" type="button" data-carousel-prev aria-label="Previous participants">&larr;</button>
+          <button class="carousel-btn" type="button" data-carousel-next aria-label="Next participants">&rarr;</button>
+        </div>
+      </div>
+      <div class="carousel" id="participants-carousel" tabindex="0" role="region" aria-label="Confirmed participants">
         <article class="card people-card">
           <div class="people-card__photo"><img src="assets/images/people/benjamin-rosman.webp" alt="Benjamin Rosman" width="600" height="600" loading="lazy" decoding="async" /></div>
           <h3><a href="https://www.benjaminrosman.com/" target="_blank" rel="noopener">Prof. Benjamin Rosman</a></h3>
@@ -243,6 +249,7 @@
 </footer>
 
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/summit.js" defer></script>
 
 </body>
 </html>
