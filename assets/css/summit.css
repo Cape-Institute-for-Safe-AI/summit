@@ -453,3 +453,9 @@
   .carousel { grid-auto-columns: 82%; }
   .carousel-btn { width: 42px; height: 42px; }
 }
+
+/* Profile links on participant cards: pinned to the bottom so rows line up */
+.people-card .team-card__links {
+  margin-top: auto;
+  padding-top: 4px;
+}
