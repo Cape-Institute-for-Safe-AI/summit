@@ -459,3 +459,23 @@
   margin-top: auto;
   padding-top: 4px;
 }
+/* Keep summit hero content within narrow screens. */
+@media (max-width: 900px) {
+  .summit-hero .hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summit-hero .hero__text {
+    min-width: 0;
+  }
+
+  .summit-hero h1 {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 480px) {
+  .summit-hero .hero__focus-list {
+    grid-template-columns: 1fr;
+  }
+}
