@@ -18,7 +18,7 @@
 
 <link rel="preload" href="assets/fonts/Axion.otf" as="font" type="font/otf" crossorigin />
 <link rel="stylesheet" href="assets/css/style.css" />
-<link rel="stylesheet" href="assets/css/summit.css" />
+<link rel="stylesheet" href="assets/css/summit.css?v=640d4dca" />
 </head>
 <body>
 
@@ -181,11 +181,16 @@
           <button class="carousel-btn" type="button" data-carousel-next aria-label="Next participants">&rarr;</button>
         </div>
       </div>
-      <div class="carousel" id="participants-carousel" tabindex="0" role="region" aria-label="Confirmed participants">
+      <div class="carousel" id="participants-carousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Confirmed participants">
+        <div class="carousel__track">
         <article class="card people-card">
           <div class="people-card__photo"><img src="assets/images/people/benjamin-rosman.webp" alt="Benjamin Rosman" width="600" height="600" loading="lazy" decoding="async" /></div>
           <h3><a href="https://www.benjaminrosman.com/" target="_blank" rel="noopener">Prof. Benjamin Rosman</a></h3>
-          <p>Chair of the independent panel drafting South Africa's National AI Policy; Founding Director of the Machine Intelligence &amp; Neural Discovery (MIND) Unit, University of the Witwatersrand.</p>
+          <p class="people-card__role">Chair of the independent panel drafting South Africa's National AI Policy.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>Founding Director of the Machine Intelligence &amp; Neural Discovery (MIND) Unit, University of the Witwatersrand.</p>
+          </details>
           <div class="team-card__links">
             <a class="team-card__icon-link" href="https://www.linkedin.com/in/benjamin-rosman-a734792b/" target="_blank" rel="noopener" aria-label="Benjamin Rosman on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
             <a class="team-card__icon-link" href="https://www.benjaminrosman.com/" target="_blank" rel="noopener" aria-label="Benjamin Rosman's website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></a>
@@ -194,49 +199,81 @@
         <article class="card people-card">
           <div class="people-card__photo"><img src="assets/images/people/rachel-adams.webp" alt="Rachel Adams" width="600" height="600" loading="lazy" decoding="async" /></div>
           <h3><a href="https://www.linkedin.com/in/rachel-adams-895608255" target="_blank" rel="noopener">Prof. Rachel Adams</a></h3>
-          <p>Executive Director, Leverhulme Centre for the Future of Intelligence, Cambridge; Founding CEO, Global Center on AI Governance; co-PI of the African Hub on AI Safety, Peace and Security.</p>
+          <p class="people-card__role">Executive Director, Leverhulme Centre for the Future of Intelligence, Cambridge.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>Founding CEO, Global Center on AI Governance; co-PI of the African Hub on AI Safety, Peace and Security.</p>
+          </details>
           <div class="team-card__links">
             <a class="team-card__icon-link" href="https://www.linkedin.com/in/rachel-adams-895608255" target="_blank" rel="noopener" aria-label="Rachel Adams on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
           </div>
         </article>
         <article class="card people-card">
+          <div class="people-card__photo"><img src="assets/images/people/jake-effoduh.webp?v=6b32b852" alt="Jake Okechukwu Effoduh" width="600" height="600" loading="lazy" decoding="async" /></div>
+          <h3><a href="https://www.linkedin.com/in/effoduh" target="_blank" rel="noopener">Prof. Jake Okechukwu Effoduh</a></h3>
+          <p class="people-card__role">Assistant Professor, Lincoln Alexander School of Law, Toronto Metropolitan University.</p>
+          <div class="team-card__links">
+            <a class="team-card__icon-link" href="https://www.linkedin.com/in/effoduh" target="_blank" rel="noopener" aria-label="Jake Okechukwu Effoduh on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
+          </div>
+        </article>
+        <article class="card people-card">
+          <div class="people-card__photo"><img src="assets/images/people/sumaya-nur-adan.webp" alt="Sumaya Nur Adan" width="600" height="600" loading="lazy" decoding="async" /></div>
+          <h3><a href="https://www.linkedin.com/in/sumaya-nur-adan/" target="_blank" rel="noopener">Sumaya Nur Adan</a></h3>
+          <p class="people-card__role">Co-Director, Centre for AI Security and Access.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>DPhil student in Computer Science at the University of Oxford and Research Affiliate at the Oxford Martin AI Governance Initiative. Her research focuses on decentralised AI security infrastructure, AI evaluation and verification, and the governance foundations needed for trustworthy AI deployment. Previously, she served as a Senior AI Risk Analyst at the UK Department for Science, Innovation and Technology and contributed to global AI governance initiatives, including work with the International Telecommunication Union on AI evaluation and verification and the African Commission.</p>
+          </details>
+          <div class="team-card__links">
+            <a class="team-card__icon-link" href="https://www.linkedin.com/in/sumaya-nur-adan/" target="_blank" rel="noopener" aria-label="Sumaya Nur Adan on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
+          </div>
+        </article>
+        <article class="card people-card">
+          <div class="people-card__photo"><img src="assets/images/people/kevin-frazier.webp" alt="Kevin Frazier" width="600" height="600" loading="lazy" decoding="async" /></div>
+          <h3><a href="https://www.linkedin.com/in/kevin-t-frazier/" target="_blank" rel="noopener">Prof. Kevin Frazier</a></h3>
+          <p class="people-card__role">Director of the AI Innovation and Law Program, University of Texas School of Law.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>Co-host of <em>Scaling Laws</em>; Senior Editor at Lawfare.</p>
+          </details>
+          <div class="team-card__links">
+            <a class="team-card__icon-link" href="https://www.linkedin.com/in/kevin-t-frazier/" target="_blank" rel="noopener" aria-label="Kevin Frazier on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
+          </div>
+        </article>
+        <article class="card people-card">
           <div class="people-card__photo"><img src="assets/images/people/jonathan-shock.webp" alt="Jonathan Shock" width="600" height="600" loading="lazy" decoding="async" /></div>
           <h3><a href="https://shocklab.net/" target="_blank" rel="noopener">Prof. Jonathan Shock</a></h3>
-          <p>Director of the University of Cape Town AI Initiative; co-PI of the African Hub on AI Safety, Peace and Security.</p>
+          <p class="people-card__role">Director of the University of Cape Town AI Initiative.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>Co-PI of the African Hub on AI Safety, Peace and Security.</p>
+          </details>
           <div class="team-card__links">
             <a class="team-card__icon-link" href="https://www.linkedin.com/in/jonathan-shock-38658928/" target="_blank" rel="noopener" aria-label="Jonathan Shock on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
             <a class="team-card__icon-link" href="https://shocklab.net/" target="_blank" rel="noopener" aria-label="Jonathan Shock's website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></a>
           </div>
         </article>
         <article class="card people-card">
-          <div class="people-card__photo"><img src="assets/images/people/kevin-frazier.webp" alt="Kevin Frazier" width="600" height="600" loading="lazy" decoding="async" /></div>
-          <h3><a href="https://www.linkedin.com/in/kevin-t-frazier/" target="_blank" rel="noopener">Prof. Kevin Frazier</a></h3>
-          <p>Director of the AI Innovation and Law Program, University of Texas School of Law; co-host of <em>Scaling Laws</em>; Senior Editor at Lawfare.</p>
+          <div class="people-card__photo"><img src="assets/images/people/joanna-wiaterek.webp" alt="Joanna Wiaterek" width="600" height="600" loading="lazy" decoding="async" /></div>
+          <h3><a href="https://joannawiaterek.github.io/" target="_blank" rel="noopener">Joanna Wiaterek</a></h3>
+          <p class="people-card__role">Co-Director, Centre for AI Security and Access.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>Co-founder of the Centre for AI Security and Access, with expertise in international AI governance coordination. She has worked on AI benefit-sharing, global AI safety, state resilience and foreign aid, and writes about the role of the Vatican in AI governance and peace-making.</p>
+          </details>
           <div class="team-card__links">
-            <a class="team-card__icon-link" href="https://www.linkedin.com/in/kevin-t-frazier/" target="_blank" rel="noopener" aria-label="Kevin Frazier on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
-          </div>
-        </article>
-        <article class="card people-card">
-          <div class="people-card__photo"><img src="assets/images/people/jake-effoduh.webp?v=6b32b852" alt="Jake Okechukwu Effoduh" width="600" height="600" loading="lazy" decoding="async" /></div>
-          <h3><a href="https://www.linkedin.com/in/effoduh" target="_blank" rel="noopener">Prof. Jake Okechukwu Effoduh</a></h3>
-          <p>Assistant Professor, Lincoln Alexander School of Law, Toronto Metropolitan University.</p>
-          <div class="team-card__links">
-            <a class="team-card__icon-link" href="https://www.linkedin.com/in/effoduh" target="_blank" rel="noopener" aria-label="Jake Okechukwu Effoduh on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
-          </div>
-        </article>
-        <article class="card people-card">
-          <div class="people-card__photo"><img src="assets/images/people/anton-leicht.webp" alt="Anton Leicht" width="600" height="600" loading="lazy" decoding="async" /></div>
-          <h3><a href="https://antonleicht.me/" target="_blank" rel="noopener">Anton Leicht</a></h3>
-          <p>Fellow, Carnegie Endowment for International Peace.</p>
-          <div class="team-card__links">
-            <a class="team-card__icon-link" href="https://www.linkedin.com/in/antonleicht/" target="_blank" rel="noopener" aria-label="Anton Leicht on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
-            <a class="team-card__icon-link" href="https://antonleicht.me/" target="_blank" rel="noopener" aria-label="Anton Leicht's website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></a>
+            <a class="team-card__icon-link" href="https://www.linkedin.com/in/joanna-wiaterek-545726201" target="_blank" rel="noopener" aria-label="Joanna Wiaterek on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
+            <a class="team-card__icon-link" href="https://joannawiaterek.github.io/" target="_blank" rel="noopener" aria-label="Joanna Wiaterek's website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></a>
           </div>
         </article>
         <article class="card people-card">
           <div class="people-card__photo"><img src="assets/images/people/jelle-donders.webp" alt="Jelle Donders" width="600" height="600" loading="lazy" decoding="async" /></div>
           <h3><a href="https://www.linkedin.com/in/jelle-donders" target="_blank" rel="noopener">Jelle Donders</a></h3>
-          <p>Strategic Advisor AI, Dutch Government; Safe AI Netherlands.</p>
+          <p class="people-card__role">Strategic Advisor AI, Dutch Government.</p>
+          <details class="people-card__more">
+            <summary>More</summary>
+            <p>Safe AI Netherlands.</p>
+          </details>
           <div class="team-card__links">
             <a class="team-card__icon-link" href="https://www.linkedin.com/in/jelle-donders" target="_blank" rel="noopener" aria-label="Jelle Donders on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
           </div>
@@ -244,12 +281,13 @@
         <article class="card people-card">
           <div class="people-card__photo"><img src="assets/images/people/leo-hyams.webp" alt="Leo Hyams" width="600" height="600" loading="lazy" decoding="async" /></div>
           <h3><a href="https://cisai.co/team.html" target="_blank" rel="noopener">Leo Hyams</a></h3>
-          <p>Founder and Executive Director, Cape Institute for Safe AI.</p>
+          <p class="people-card__role">Founder and Executive Director, Cape Institute for Safe AI.</p>
           <div class="team-card__links">
             <a class="team-card__icon-link" href="https://www.linkedin.com/in/leo-hyams-63960a163/" target="_blank" rel="noopener" aria-label="Leo Hyams on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zM8.5 8h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.9c0-1.65-.03-3.77-2.3-3.77-2.3 0-2.65 1.8-2.65 3.65V23h-4V8z"/></svg></a>
             <a class="team-card__icon-link" href="https://leonidasaurelius.xyz" target="_blank" rel="noopener" aria-label="Leo Hyams's website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg></a>
           </div>
         </article>
+        </div>
       </div>
     </div>
   </section>
@@ -267,7 +305,7 @@
 </footer>
 
 <script src="assets/js/main.js" defer></script>
-<script src="assets/js/summit.js" defer></script>
+<script src="assets/js/summit.js?v=a81c82e7" defer></script>
 
 </body>
 </html>

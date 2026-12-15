@@ -414,22 +414,23 @@
   cursor: default;
 }
 
+/* Looping gallery: --full whole cards in view, plus one card each side that
+   fades to fully transparent --peek (2/3) of the way out. Card width comes
+   from the viewport via container query units. */
 .carousel {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: calc((100% - 1px) / 4);
+  --full: 4;
+  --peek: 0.6667;
+  position: relative;
   margin-top: 22px;
-  border-top: var(--border);
-  border-left: var(--border);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-}
-
-.carousel::-webkit-scrollbar {
-  display: none;
+  overflow: hidden;
+  container-type: inline-size;
+  touch-action: pan-y;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 var(--fade), #000 calc(100% - var(--fade)), transparent 100%);
+          mask-image: linear-gradient(to right, transparent 0, #000 var(--fade), #000 calc(100% - var(--fade)), transparent 100%);
+  /* --card resolves on the cards (100cqi = this carousel's width);
+     --fade is used by the mask on the carousel itself, so it uses %. */
+  --card: calc(100cqi / (var(--full) + 2 * var(--peek)));
+  --fade: calc(100% * var(--peek) / (var(--full) + 2 * var(--peek)));
 }
 
 .carousel:focus-visible {
@@ -437,20 +438,108 @@
   outline-offset: 4px;
 }
 
-.carousel > .card {
-  scroll-snap-align: start;
+.carousel__track {
+  display: flex;
+  align-items: stretch;
+  will-change: transform;
+  transition: transform 0.45s ease;
+}
+
+.carousel__track.is-jumping {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel__track { transition: none; }
+}
+
+.carousel .people-card {
+  flex: 0 0 var(--card);
+  width: var(--card);
+  min-height: 0;
+  padding: 20px;
+  gap: 10px;
+  border-top: var(--border);
+  border-bottom: var(--border);
+}
+
+.carousel .people-card:first-child {
+  border-left: var(--border);
+}
+
+.carousel .people-card h3 {
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.people-card__role {
+  flex: 1 0 auto; /* keeps "More" and the icon row on one line across cards */
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.people-card__more {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.people-card__more summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-blue);
+}
+
+.people-card__more summary::-webkit-details-marker {
+  display: none;
+}
+
+.people-card__more summary::after {
+  content: " +";
+}
+
+.people-card__more[open] summary::after {
+  content: " \2212";
+}
+
+/* The extra detail opens as a panel over the upper card, so the card
+   keeps its standard size and the row does not grow. */
+.people-card__more {
+  position: relative;
+}
+
+.people-card__more p {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% + 8px);
+  z-index: 2;
+  margin: 0;
+  padding: 12px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overflow-wrap: break-word;
+  scrollbar-width: thin;
+  font-size: 13px;
+  background: var(--color-bg);
+  border: var(--border);
+  color: var(--color-ink);
 }
 
 @media (max-width: 1100px) {
-  .carousel { grid-auto-columns: calc((100% - 1px) / 3); }
+  .carousel { --full: 3; }
 }
 
 @media (max-width: 800px) {
-  .carousel { grid-auto-columns: calc((100% - 1px) / 2); }
+  .carousel { --full: 2; }
 }
 
 @media (max-width: 520px) {
-  .carousel { grid-auto-columns: 82%; }
+  .carousel { --full: 1; --peek: 0.3; }
   .carousel-btn { width: 42px; height: 42px; }
 }
 
