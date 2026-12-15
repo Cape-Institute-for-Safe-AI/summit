@@ -472,21 +472,32 @@
   line-height: 1.2;
 }
 
-.people-card__role {
-  min-height: calc(4 * 1.45em); /* four lines, so "More" lines up across cards and stays under the role */
+/* Affiliations: the first shows by default; "More" reveals the rest in the
+   same list, directly below it. Opening a card grows it, and the flex row
+   stretches every card to match so the box edges stay aligned. */
+.people-card__affils {
+  min-height: calc(3 * 1.45em);
   margin: 0;
-  font-size: 14px;
-  line-height: 1.45;
-}
-
-.people-card__more {
-  font-size: 14px;
-  line-height: 1.45;
-}
-
-.people-card__more summary {
-  cursor: pointer;
+  padding: 0;
   list-style: none;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.people-card__affils li + li {
+  margin-top: 6px;
+}
+
+.people-card:not(.is-open) .people-card__extra {
+  display: none;
+}
+
+.people-card__toggle {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
   font-family: var(--font-mono);
   font-size: 12px;
   text-transform: uppercase;
@@ -494,23 +505,8 @@
   color: var(--color-blue);
 }
 
-.people-card__more summary::-webkit-details-marker {
-  display: none;
-}
-
-.people-card__more summary::after {
-  content: " +";
-}
-
-.people-card__more[open] summary::after {
-  content: " \2212";
-}
-
-/* Opening "More" grows its card; the flex row stretches every card to match,
-   so the box edges stay aligned. */
-.people-card__more p {
-  margin: 8px 0 0;
-  color: var(--color-muted);
+.people-card__toggle:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 1100px) {

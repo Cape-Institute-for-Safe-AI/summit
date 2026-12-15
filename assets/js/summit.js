@@ -15,21 +15,26 @@ document.addEventListener('DOMContentLoaded', () => {
   const makeClones = () => originals.map((card) => {
     const c = card.cloneNode(true);
     c.setAttribute('aria-hidden', 'true');
-    c.querySelectorAll('a, summary').forEach((el) => el.setAttribute('tabindex', '-1'));
+    c.querySelectorAll('a, button').forEach((el) => el.setAttribute('tabindex', '-1'));
     return c;
   });
   track.prepend(...makeClones());
   track.append(...makeClones());
 
-  // Keep "More" open/closed state identical across a card and its clones.
-  track.addEventListener('toggle', (e) => {
-    const d = e.target;
-    if (!(d instanceof HTMLDetailsElement)) return;
-    const i = d.closest('.people-card').dataset.i;
-    track.querySelectorAll(`.people-card[data-i="${i}"] details`).forEach((o) => {
-      if (o !== d && o.open !== d.open) o.open = d.open;
+  // "More" opens a card's full affiliation list; a card and its clones
+  // share the same state so the loop jump never changes what is shown.
+  track.addEventListener('click', (e) => {
+    const btn = e.target.closest('.people-card__toggle');
+    if (!btn) return;
+    const i = btn.closest('.people-card').dataset.i;
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    track.querySelectorAll(`.people-card[data-i="${i}"]`).forEach((card) => {
+      card.classList.toggle('is-open', open);
+      const b = card.querySelector('.people-card__toggle');
+      b.setAttribute('aria-expanded', String(open));
+      b.textContent = open ? 'Less \u2212' : 'More +';
     });
-  }, true);
+  });
 
   let index = n; // first fully visible card = first real card
   const metrics = () => {
