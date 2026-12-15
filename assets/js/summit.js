@@ -21,19 +21,10 @@ document.addEventListener('DOMContentLoaded', () => {
   track.prepend(...makeClones());
   track.append(...makeClones());
 
-  // Size an open "More" panel to the space above its toggle, and keep the
-  // open/closed state identical across a card and its clones.
-  const fit = (d) => {
-    const card = d.closest('.people-card');
-    const panel = d.querySelector('p');
-    const pad = parseFloat(getComputedStyle(card).paddingTop) || 0;
-    const room = d.getBoundingClientRect().top - card.getBoundingClientRect().top - pad - 8;
-    panel.style.maxHeight = `${Math.max(80, room)}px`;
-  };
+  // Keep "More" open/closed state identical across a card and its clones.
   track.addEventListener('toggle', (e) => {
     const d = e.target;
     if (!(d instanceof HTMLDetailsElement)) return;
-    if (d.open) fit(d);
     const i = d.closest('.people-card').dataset.i;
     track.querySelectorAll(`.people-card[data-i="${i}"] details`).forEach((o) => {
       if (o !== d && o.open !== d.open) o.open = d.open;
@@ -87,6 +78,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) move(dx < 0 ? 1 : -1);
   });
 
-  window.addEventListener('resize', () => { render(false); track.querySelectorAll('details[open]').forEach(fit); });
+  window.addEventListener('resize', () => render(false));
   render(false);
 });
